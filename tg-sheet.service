@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram to Google Sheets
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=tgsheet
+WorkingDirectory=/opt/tg-sheet
+EnvironmentFile=/opt/tg-sheet/.env
+ExecStart=/opt/tg-sheet/venv/bin/python tg_to_sheet.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
