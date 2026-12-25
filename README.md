@@ -1,4 +1,4 @@
-# tg-sheet: Telegram messages from unknown people into one Google Sheet
+# telegram-candidate-crm: a mini-CRM for recruiters, Telegram messages from unknown people in one Google Sheet
 
 A small Python program (Telethon + gspread) for recruiters who get hundreds of Telegram messages from candidates. It watches your Telegram account and writes every new message from people who are **not in your contacts** into a Google Sheet.
 
@@ -56,6 +56,6 @@ Author: [Elena Shchelchkova](https://www.linkedin.com/in/elenabg)
 ---
 
 ## По-русски
-**tg-sheet** - небольшая программа для рекрутеров: она сама записывает каждое новое сообщение от незнакомых людей в Telegram в Google-таблицу. Один человек - одна строка, вакансия определяется по ключевым словам из вкладки "Вакансии", резюме и фото копируются в закрытый канал, а название файла в таблице становится ссылкой на копию. Программа только читает, ничего не отправляет.
+**telegram-candidate-crm** - небольшая программа (мини-CRM) для рекрутеров: она сама записывает каждое новое сообщение от незнакомых людей в Telegram в Google-таблицу. Один человек - одна строка, вакансия определяется по ключевым словам из вкладки "Вакансии", резюме и фото копируются в закрытый канал, а название файла в таблице становится ссылкой на копию. Программа только читает, ничего не отправляет.
 
 Важно: файлы `.env`, `google.json` и `session` никогда не загружайте на GitHub и не отправляйте в чаты. Данные кандидатов - персональные данные, за них отвечаете вы. Это не юридическая консультация.
